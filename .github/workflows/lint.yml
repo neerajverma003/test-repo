@@ -10,9 +10,23 @@ jobs:
     steps:
       - name: checkout the code
         uses: actions/checkout@v7
+      
+      - name: installing python
+        uses: actions/setup-python@v5
+        with:
+          pyhton-version : "3.11"
+          
       - name: install  linter
-        run: pip install ruff
+        run: pip install ruffth
+        
       - name: check the code for linting
         run: ruff check . --fix
+        
+      - name: installing python
+        uses: actions/setup-python@v5
+        with:
+          pyhton-version : "3.11"
+          
+        
   
         
